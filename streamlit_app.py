@@ -13,7 +13,7 @@ st.caption("Powered by OpenAI")
 
 # Load API key
 try:
-    api_key = st.secrets["OPENAI_API_KEY"]
+    api_key = st.secrets["key_PkB7FHI38W4yEiVa"]
 except (KeyError, FileNotFoundError):
     st.error("API key missing. Check Streamlit Secrets.")
     st.stop()
